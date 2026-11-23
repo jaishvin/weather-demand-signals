@@ -10,16 +10,16 @@ how far each day sits from the *normal* weather for that city and time of year.
 
 ## This week's signals
 <!-- REPORT:START -->
-**Latest run: 16 Nov 2026, 15:23 IST**. [Full report](reports/weekly_report.md)
+**Latest run: 23 Nov 2026, 16:24 IST**. [Full report](reports/weekly_report.md)
 
 | City | Heat days | Heavy rain days | Cold snap days | First flag | Watch-list |
 |---|---|---|---|---|---|
-| Mumbai | 1 | 0 | 0 | 24 Nov | Summer cottons, linen, sunglasses, sunscreen |
+| Mumbai | 0 | 0 | 0 | — | No unusual weather |
 | Delhi | 0 | 0 | 0 | — | No unusual weather |
-| Bengaluru | 7 | 0 | 2 | 19 Nov | Summer cottons, linen, sunglasses, sunscreen; Jackets, sweatshirts, thermals |
-| Hyderabad | 6 | 0 | 0 | 22 Nov | Summer cottons, linen, sunglasses, sunscreen |
-| Chennai | 7 | 0 | 2 | 17 Nov | Summer cottons, linen, sunglasses, sunscreen; Jackets, sweatshirts, thermals |
-| Kolkata | 0 | 3 | 0 | 20 Nov | Rainwear, waterproof footwear, umbrellas |
+| Bengaluru | 2 | 0 | 4 | 30 Nov | Summer cottons, linen, sunglasses, sunscreen; Jackets, sweatshirts, thermals |
+| Hyderabad | 3 | 0 | 0 | 24 Nov | Summer cottons, linen, sunglasses, sunscreen |
+| Chennai | 0 | 0 | 5 | 30 Nov | Jackets, sweatshirts, thermals |
+| Kolkata | 0 | 0 | 0 | — | No unusual weather |
 
 ![Forecast vs normal](reports/forecast_vs_normal.png)
 <!-- REPORT:END -->
