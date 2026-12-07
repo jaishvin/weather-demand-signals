@@ -10,16 +10,16 @@ how far each day sits from the *normal* weather for that city and time of year.
 
 ## This week's signals
 <!-- REPORT:START -->
-**Latest run: 30 Nov 2026, 17:20 IST**. [Full report](reports/weekly_report.md)
+**Latest run: 07 Dec 2026, 17:14 IST**. [Full report](reports/weekly_report.md)
 
 | City | Heat days | Heavy rain days | Cold snap days | First flag | Watch-list |
 |---|---|---|---|---|---|
-| Mumbai | 1 | 0 | 0 | 08 Dec | Summer cottons, linen, sunglasses, sunscreen |
+| Mumbai | 1 | 0 | 0 | 19 Dec | Summer cottons, linen, sunglasses, sunscreen |
 | Delhi | 0 | 0 | 0 | — | No unusual weather |
-| Bengaluru | 8 | 0 | 5 | 01 Dec | Summer cottons, linen, sunglasses, sunscreen; Jackets, sweatshirts, thermals |
-| Hyderabad | 10 | 0 | 1 | 01 Dec | Summer cottons, linen, sunglasses, sunscreen; Jackets, sweatshirts, thermals |
-| Chennai | 1 | 0 | 7 | 07 Dec | Summer cottons, linen, sunglasses, sunscreen; Jackets, sweatshirts, thermals |
-| Kolkata | 0 | 0 | 0 | — | No unusual weather |
+| Bengaluru | 12 | 0 | 1 | 08 Dec | Summer cottons, linen, sunglasses, sunscreen; Jackets, sweatshirts, thermals |
+| Hyderabad | 10 | 0 | 0 | 08 Dec | Summer cottons, linen, sunglasses, sunscreen |
+| Chennai | 6 | 0 | 6 | 08 Dec | Summer cottons, linen, sunglasses, sunscreen; Jackets, sweatshirts, thermals |
+| Kolkata | 2 | 0 | 0 | 12 Dec | Summer cottons, linen, sunglasses, sunscreen |
 
 ![Forecast vs normal](reports/forecast_vs_normal.png)
 <!-- REPORT:END -->
