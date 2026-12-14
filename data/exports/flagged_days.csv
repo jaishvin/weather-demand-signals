@@ -1,39 +1,30 @@
 city,date,signal,value,normal,z,unit
-Bengaluru,2026-12-08,Heat,29.8,26.04,2.07,°C max
-Chennai,2026-12-08,Cold snap,22.0,23.62,-1.69,°C min
-Hyderabad,2026-12-08,Heat,30.4,28.37,1.82,°C max
-Bengaluru,2026-12-09,Heat,29.0,26.07,1.63,°C max
-Hyderabad,2026-12-09,Heat,30.6,28.29,2.01,°C max
-Bengaluru,2026-12-10,Cold snap,14.5,17.53,-1.88,°C min
-Bengaluru,2026-12-10,Heat,29.6,26.07,1.99,°C max
-Hyderabad,2026-12-10,Heat,30.5,28.24,1.94,°C max
-Bengaluru,2026-12-11,Heat,29.4,26.11,1.89,°C max
-Chennai,2026-12-11,Cold snap,21.6,23.52,-1.86,°C min
-Hyderabad,2026-12-11,Heat,31.1,28.17,2.57,°C max
-Bengaluru,2026-12-12,Heat,30.4,26.11,2.47,°C max
-Chennai,2026-12-12,Cold snap,21.1,23.46,-2.25,°C min
-Hyderabad,2026-12-12,Heat,31.6,28.07,3.22,°C max
-Kolkata,2026-12-12,Heat,28.2,25.84,1.58,°C max
-Bengaluru,2026-12-13,Heat,30.9,26.08,2.78,°C max
-Chennai,2026-12-13,Cold snap,21.6,23.38,-1.64,°C min
-Hyderabad,2026-12-13,Heat,32.2,28.03,4.02,°C max
-Kolkata,2026-12-13,Heat,28.6,25.79,1.88,°C max
-Bengaluru,2026-12-14,Heat,32.6,26.08,3.72,°C max
-Chennai,2026-12-14,Cold snap,21.0,23.32,-2.07,°C min
-Chennai,2026-12-14,Heat,30.6,27.97,2.82,°C max
-Hyderabad,2026-12-14,Heat,31.7,27.97,3.71,°C max
-Bengaluru,2026-12-15,Heat,31.8,26.05,3.23,°C max
-Chennai,2026-12-15,Cold snap,21.0,23.25,-1.89,°C min
-Chennai,2026-12-15,Heat,29.6,27.96,1.78,°C max
-Hyderabad,2026-12-15,Heat,31.5,27.94,3.59,°C max
-Bengaluru,2026-12-16,Heat,30.6,26.05,2.55,°C max
-Chennai,2026-12-16,Heat,29.4,27.97,1.73,°C max
-Hyderabad,2026-12-16,Heat,30.9,27.93,3.04,°C max
-Bengaluru,2026-12-17,Heat,29.9,26.13,2.23,°C max
-Chennai,2026-12-17,Heat,30.0,27.97,2.71,°C max
-Hyderabad,2026-12-17,Heat,31.0,27.94,3.06,°C max
-Bengaluru,2026-12-18,Heat,29.5,26.24,2.26,°C max
+Bengaluru,2026-12-15,Heat,30.3,26.05,2.39,°C max
+Chennai,2026-12-15,Heat,30.7,27.96,2.97,°C max
+Hyderabad,2026-12-15,Heat,29.9,27.94,1.98,°C max
+Bengaluru,2026-12-16,Heat,29.5,26.05,1.94,°C max
+Chennai,2026-12-16,Heat,29.6,27.97,1.97,°C max
+Hyderabad,2026-12-16,Heat,29.6,27.93,1.71,°C max
+Bengaluru,2026-12-17,Heat,29.5,26.13,2.0,°C max
+Chennai,2026-12-17,Heat,30.1,27.97,2.85,°C max
+Hyderabad,2026-12-17,Heat,31.4,27.94,3.46,°C max
+Bengaluru,2026-12-18,Heat,29.6,26.24,2.33,°C max
 Chennai,2026-12-18,Heat,29.6,27.93,2.39,°C max
-Chennai,2026-12-19,Heat,29.5,27.91,2.4,°C max
-Mumbai,2026-12-19,Heat,34.3,30.99,1.58,°C max
-Bengaluru,2026-12-21,Heat,29.0,26.47,2.09,°C max
+Hyderabad,2026-12-18,Heat,31.4,27.98,3.3,°C max
+Bengaluru,2026-12-19,Heat,29.1,26.33,2.04,°C max
+Chennai,2026-12-19,Heat,29.4,27.91,2.25,°C max
+Hyderabad,2026-12-19,Heat,29.7,28.02,1.61,°C max
+Chennai,2026-12-20,Heat,29.0,27.99,1.59,°C max
+Chennai,2026-12-21,Heat,29.0,28.03,1.6,°C max
+Chennai,2026-12-22,Heat,29.3,28.03,2.12,°C max
+Hyderabad,2026-12-22,Heat,29.9,28.09,1.53,°C max
+Chennai,2026-12-23,Heat,29.2,28.06,1.9,°C max
+Bengaluru,2026-12-24,Heat,28.7,26.71,1.74,°C max
+Bengaluru,2026-12-25,Heat,28.6,26.79,1.59,°C max
+Bengaluru,2026-12-26,Heat,28.9,26.82,1.85,°C max
+Chennai,2026-12-26,Heat,29.8,28.08,2.7,°C max
+Bengaluru,2026-12-27,Heat,29.1,26.89,2.1,°C max
+Chennai,2026-12-27,Heat,29.5,28.09,2.35,°C max
+Chennai,2026-12-28,Heat,29.4,28.09,2.18,°C max
+Delhi,2026-12-28,Cold snap,5.4,8.67,-1.58,°C min
+Mumbai,2026-12-28,Heat,33.6,30.34,1.68,°C max
