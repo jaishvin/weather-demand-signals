@@ -10,15 +10,15 @@ how far each day sits from the *normal* weather for that city and time of year.
 
 ## This week's signals
 <!-- REPORT:START -->
-**Latest run: 14 Dec 2026, 23:10 IST**. [Full report](reports/weekly_report.md)
+**Latest run: 21 Dec 2026, 14:38 IST**. [Full report](reports/weekly_report.md)
 
 | City | Heat days | Heavy rain days | Cold snap days | First flag | Watch-list |
 |---|---|---|---|---|---|
-| Mumbai | 1 | 0 | 0 | 28 Dec | Summer cottons, linen, sunglasses, sunscreen |
-| Delhi | 0 | 0 | 1 | 28 Dec | Jackets, sweatshirts, thermals |
-| Bengaluru | 9 | 0 | 0 | 15 Dec | Summer cottons, linen, sunglasses, sunscreen |
-| Hyderabad | 6 | 0 | 0 | 15 Dec | Summer cottons, linen, sunglasses, sunscreen |
-| Chennai | 12 | 0 | 0 | 15 Dec | Summer cottons, linen, sunglasses, sunscreen |
+| Mumbai | 3 | 0 | 0 | 29 Dec | Summer cottons, linen, sunglasses, sunscreen |
+| Delhi | 4 | 0 | 0 | 25 Dec | Summer cottons, linen, sunglasses, sunscreen |
+| Bengaluru | 5 | 0 | 0 | 22 Dec | Summer cottons, linen, sunglasses, sunscreen |
+| Hyderabad | 0 | 0 | 0 | — | No unusual weather |
+| Chennai | 7 | 0 | 0 | 23 Dec | Summer cottons, linen, sunglasses, sunscreen |
 | Kolkata | 0 | 0 | 0 | — | No unusual weather |
 
 ![Forecast vs normal](reports/forecast_vs_normal.png)
